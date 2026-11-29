@@ -3,8 +3,7 @@
 (function () {
   "use strict";
 
-  const EMAIL = "hamama.komal.00@gmail.com";
-  const WHATSAPP = "923021976361";
+  const SUPPORT_EMAIL = "hkcraftlabs.support@gmail.com";
 
   const root = document.documentElement;
   root.classList.add("js");
@@ -32,7 +31,7 @@
 
   // Gentle reveal as sections scroll in.
   const targets = document.querySelectorAll(
-    ".section__head, .story__head, .story__body, .lane, .topics li, .step, .promises li, .talk__intro, .brief"
+    ".section__head, .app, .principles li, .support__intro, .brief, .stat, .band__row, .legal__body section"
   );
   if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver(
@@ -44,7 +43,7 @@
           }
         });
       },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.08 }
+      { rootMargin: "0px 0px -8% 0px", threshold: 0.06 }
     );
     targets.forEach((el) => {
       el.classList.add("reveal");
@@ -52,32 +51,11 @@
     });
   }
 
+  // The support form composes an email and hands it to the visitor's email app.
   const form = document.getElementById("brief");
   if (!form) return;
 
-  const topicSelect = document.getElementById("topic");
-  const message = document.getElementById("message");
   const errorBox = document.getElementById("form-error");
-
-  // Topic buttons pick the topic, then take the visitor to the message box.
-  document.querySelectorAll(".topic[data-topic]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      topicSelect.value = btn.dataset.topic;
-      document.getElementById("talk").scrollIntoView({ behavior: "smooth", block: "start" });
-      const field = message.closest(".field");
-      field.classList.add("is-flash");
-      setTimeout(() => field.classList.remove("is-flash"), 1600);
-      setTimeout(() => message.focus({ preventScroll: true }), 450);
-    });
-  });
-
-  // The form composes a message and hands it to the visitor's WhatsApp or email.
-  let channel = "whatsapp";
-  form.querySelectorAll("button[data-channel]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      channel = btn.dataset.channel;
-    });
-  });
 
   function showError(text, field) {
     errorBox.textContent = text;
@@ -95,27 +73,23 @@
     event.preventDefault();
 
     const data = new FormData(form);
+    const app = data.get("app") || "HK Craft Labs in general";
     const topic = data.get("topic") || "Something else";
     const text = (data.get("message") || "").trim();
     const name = (data.get("name") || "").trim();
 
     if (text.length < 10) {
-      showError("Add a line or two so I know what you'd like to talk about.", form.elements.message);
+      showError("Add a line or two so we know how to help.", form.elements.message);
       return;
     }
     if (!name) {
-      showError("Let me know what to call you.", form.elements.name);
+      showError("Let us know what to call you.", form.elements.name);
       return;
     }
 
-    const body = [`Hi Hamama,`, ``, `Topic: ${topic}`, ``, text, ``, `— ${name}`].join("\n");
-
-    if (channel === "whatsapp") {
-      window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(body)}`, "_blank", "noopener");
-    } else {
-      const subject = `HK Craft Labs: ${topic}`;
-      window.location.href =
-        `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    }
+    const subject = `${app}: ${topic}`;
+    const body = [`Hi HK Craft Labs,`, ``, text, ``, `App: ${app}`, `Topic: ${topic}`, ``, `— ${name}`].join("\n");
+    window.location.href =
+      `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
 })();
