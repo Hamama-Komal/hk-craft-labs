@@ -9,7 +9,7 @@ The look follows the HK Craft Labs logo kit: Obsidian `#0B0B0C`, Crimson `#D3202
 
 ## Support and privacy
 
-- App support: hkcraftlabs.support@gmail.com
+- App support: hkcraftlabs@gmail.com
 - Privacy policy: https://hk-craft-labs.vercel.app/privacy (use this URL in Play Console for every app)
 
 ## Stack

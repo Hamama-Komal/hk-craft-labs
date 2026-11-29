@@ -3,7 +3,7 @@
 (function () {
   "use strict";
 
-  const SUPPORT_EMAIL = "hkcraftlabs.support@gmail.com";
+  const SUPPORT_EMAIL = "hkcraftlabs@gmail.com";
 
   const root = document.documentElement;
   root.classList.add("js");
