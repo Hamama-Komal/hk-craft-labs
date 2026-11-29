@@ -218,29 +218,6 @@ button { font: inherit; color: inherit; }
   font: 700 clamp(15px, 1.6vw, 19px)/1 var(--serif); letter-spacing: .32em; text-transform: uppercase; color: #fff;
 }
 
-.float-card {
-  position: absolute; display: flex; align-items: center; gap: 12px;
-  padding: 10px 16px 10px 10px; border-radius: 18px; text-decoration: none; color: #fff;
-  background: rgba(22, 22, 24, .72); border: 1px solid rgba(255, 255, 255, .12);
-  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-  box-shadow: 0 20px 40px -20px rgba(0, 0, 0, .9);
-}
-.float-card img { width: 44px; height: 44px; border-radius: 12px; }
-.float-card strong { display: block; font-size: 15px; font-weight: 600; line-height: 1.2; }
-.float-card small { display: block; font-size: 12.5px; color: #a9a7a3; }
-.float-card--a { left: 0; top: 14%; }
-.float-card--b { right: 0; bottom: 10%; }
-@media (prefers-reduced-motion: no-preference) {
-  .float-card--a { animation: float 7s ease-in-out infinite; }
-  .float-card--b { animation: float 7s ease-in-out -3.5s infinite; }
-}
-@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
-@media (max-width: 520px) {
-  .float-card { padding: 8px 12px 8px 8px; }
-  .float-card img { width: 36px; height: 36px; }
-  .float-card--a { top: 4%; }
-  .float-card--b { bottom: 2%; }
-}
 
 /* ---------- Ribbon ---------- */
 
