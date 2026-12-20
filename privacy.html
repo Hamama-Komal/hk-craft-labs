@@ -50,7 +50,7 @@
       <aside class="legal__aside">
         <p class="eyebrow">Privacy policy</p>
         <h1>Your information, in plain words.</h1>
-        <p class="legal__meta">Last updated 29 November 2026</p>
+        <p class="legal__meta">Last updated 20 December 2026</p>
         <nav class="legal__toc" aria-label="On this page">
           <a href="#scope">Who this covers</a>
           <a href="#collect">What we collect</a>
@@ -94,6 +94,24 @@
             that result.
           </p>
 
+          <h3>AI features</h3>
+          <p>
+            Some apps (for example Study Desk AI) offer optional AI tools, such as turning notes into flashcards,
+            summarising text or explaining a topic. Nothing is sent until you choose an AI tool and agree on the in-app
+            consent screen. Then only the text you picked for that request (a note, text you pasted or a topic you
+            typed) is sent to Google's Gemini models through Google Firebase AI Logic to create the result. We don't
+            store that text on our own servers. Google processes it under its own terms, and may use it to improve its
+            services, so please don't include personal or sensitive information in text you send to AI. You can turn AI
+            tools off in the app's Settings.
+          </p>
+
+          <h3>App integrity checks</h3>
+          <p>
+            To protect AI features from abuse, apps that use them check that requests come from the genuine app
+            installed from Google Play, using Firebase App Check with Google Play Integrity. This sends technical
+            information about the app and device to Google. It does not include your content.
+          </p>
+
           <h3>Device permissions</h3>
           <p>
             Some apps ask for access to your camera, microphone, photos and media, or location. We only ask when a
@@ -106,7 +124,10 @@
           <p>
             Some of our apps use Google Firebase to collect anonymous usage statistics and crash reports, such as which
             screens are opened, your device model and Android version, and what went wrong when the app crashed. This
-            helps us fix bugs. It does not include your name, your files or your messages.
+            helps us fix bugs. It does not include your name, your files or your messages. Where an app has a
+            <em>Usage analytics</em> switch in its Settings, turning it off stops these statistics. Our apps may also
+            use Firebase Remote Config to receive settings, such as daily limits for AI tools, without an app update.
+            This uses an anonymous Firebase installation ID.
           </p>
 
           <h3>Advertising</h3>
@@ -119,8 +140,13 @@
 
           <h3>Purchases</h3>
           <p>
-            If an app offers in-app purchases or subscriptions, payment is handled entirely by Google Play. We never
-            see or store your card or bank details. We only receive confirmation that a purchase was made.
+            If an app offers in-app purchases or subscriptions (for example Study Desk AI Premium), payment is handled
+            entirely by Google Play. We never see or store your card or bank details. To unlock your purchase and check
+            that a subscription is still active, the app sends a random, anonymous app user ID and your Google Play
+            purchase information (product, purchase token, dates and status) to RevenueCat, the service we use to
+            manage subscriptions, together with basic technical details such as app version and country. We don't send
+            your name, email address or anything you create in the app. You can cancel a subscription at any time in
+            <em>Google Play → Payments &amp; subscriptions → Subscriptions</em>.
           </p>
 
           <h3>When you contact us</h3>
@@ -135,6 +161,8 @@
           <ul>
             <li>To make the app's features work, like recording, editing, saving or measuring.</li>
             <li>To find and fix crashes and improve the apps.</li>
+            <li>To run optional AI tools you choose to use, and to keep them from being abused.</li>
+            <li>To unlock and manage purchases and subscriptions.</li>
             <li>To show ads in free apps, where an app includes them.</li>
             <li>To reply to you when you get in touch, and to give you support.</li>
           </ul>
@@ -151,6 +179,12 @@
             <li><strong>Google Play</strong> for distribution, purchases and subscriptions.</li>
             <li><strong>Google Firebase</strong> for analytics and crash reporting.
               <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy information</a></li>
+            <li><strong>Google Gemini</strong> (through Firebase AI Logic) for AI features, only when you use them.
+              <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API terms</a></li>
+            <li><strong>Firebase App Check and Remote Config</strong> for app integrity and remote settings.
+              <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy information</a></li>
+            <li><strong>RevenueCat</strong> for managing in-app subscriptions.
+              <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat privacy policy</a></li>
             <li><strong>Google AdMob</strong> for ads.
               <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">How Google uses information from ads</a></li>
           </ul>
@@ -166,7 +200,10 @@
           <p>
             Files you create stay on your device until you delete them or uninstall the app. Anonymous analytics and
             crash data are kept by Firebase for a limited period under Google's retention settings. Messages you send
-            us are kept only as long as we need them to help you, and are deleted sooner if you ask.
+            us are kept only as long as we need them to help you, and are deleted sooner if you ask. Text you send to
+            AI tools is not kept by us; Google may keep it for a limited time under its Gemini API terms. Purchase
+            records are kept by Google Play and RevenueCat for as long as needed to provide the subscription and meet
+            legal and tax obligations.
           </p>
         </section>
 
@@ -184,6 +221,8 @@
           <ul>
             <li>Turn app permissions on or off in your phone's settings.</li>
             <li>Reset your advertising ID or opt out of personalised ads.</li>
+            <li>Turn off AI tools or usage analytics in an app's Settings.</li>
+            <li>Cancel a subscription anytime in Google Play → Payments &amp; subscriptions → Subscriptions.</li>
             <li>Uninstall an app to remove its data from your device.</li>
             <li>Email us to ask what information we hold about you, or to have it corrected or deleted. We'll reply
               within 30 days.</li>
