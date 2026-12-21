@@ -407,6 +407,7 @@ button { font: inherit; color: inherit; }
 .legal__toc { display: grid; gap: 2px; margin-top: 28px; border-left: 1px solid var(--line); }
 .legal__toc a { padding: 5px 0 5px 16px; margin-left: -1px; border-left: 2px solid transparent; text-decoration: none; color: var(--ink-2); font-size: 15px; }
 .legal__toc a:hover { color: var(--ink); border-left-color: var(--crimson); }
+.legal__toc a.legal__toc-sub { padding-left: 30px; font-size: 14px; }
 @media (max-width: 900px) { .legal__toc { display: none; } }
 
 .legal__body { max-width: 44em; }
@@ -417,7 +418,7 @@ button { font: inherit; color: inherit; }
 }
 .legal__body section { padding-top: 40px; scroll-margin-top: 90px; }
 .legal__body h2 { font-size: clamp(23px, 2.4vw, 28px); }
-.legal__body h3 { margin-top: 22px; font-size: 18px; font-family: var(--sans); font-weight: 700; letter-spacing: 0; }
+.legal__body h3 { scroll-margin-top: 90px; margin-top: 22px; font-size: 18px; font-family: var(--sans); font-weight: 700; letter-spacing: 0; }
 .legal__body p, .legal__body li { color: var(--ink-2); }
 .legal__body h2 + p, .legal__body h3 + p { margin-top: 8px; }
 .legal__body p + p, .legal__body ul + p { margin-top: 12px; }

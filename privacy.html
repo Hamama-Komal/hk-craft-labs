@@ -50,10 +50,12 @@
       <aside class="legal__aside">
         <p class="eyebrow">Privacy policy</p>
         <h1>Your information, in plain words.</h1>
-        <p class="legal__meta">Last updated 20 December 2026</p>
+        <p class="legal__meta">Last updated 11 December 2026</p>
         <nav class="legal__toc" aria-label="On this page">
           <a href="#scope">Who this covers</a>
           <a href="#collect">What we collect</a>
+          <a class="legal__toc-sub" href="#ai-features">AI features</a>
+          <a class="legal__toc-sub" href="#integrity">App integrity checks</a>
           <a href="#use">How we use it</a>
           <a href="#share">Who we share it with</a>
           <a href="#keep">How long we keep it</a>
@@ -94,22 +96,22 @@
             that result.
           </p>
 
-          <h3>AI features</h3>
+          <h3 id="ai-features">AI features</h3>
           <p>
-            Some apps (for example Study Desk AI) offer optional AI tools, such as turning notes into flashcards,
+            Some apps (for example Study Desk) offer optional AI tools, such as turning notes into flashcards,
             summarising text or explaining a topic. Nothing is sent until you choose an AI tool and agree on the in-app
             consent screen. Then only the text you picked for that request (a note, text you pasted or a topic you
             typed) is sent to Google's Gemini models through Google Firebase AI Logic to create the result. We don't
-            store that text on our own servers. Google processes it under its own terms, and may use it to improve its
-            services, so please don't include personal or sensitive information in text you send to AI. You can turn AI
-            tools off in the app's Settings.
+            store that text on our own servers. Google processes it under its own terms; when the free tier of the
+            Gemini API is used, Google may use it to improve its services, so please don't include personal or
+            sensitive information in text you send to AI. You can turn AI tools off in the app's Settings.
           </p>
 
-          <h3>App integrity checks</h3>
+          <h3 id="integrity">App integrity checks</h3>
           <p>
-            To protect AI features from abuse, apps that use them check that requests come from the genuine app
+            To protect our AI features from abuse, apps that use them check that requests come from the genuine app
             installed from Google Play, using Firebase App Check with Google Play Integrity. This sends technical
-            information about the app and device to Google. It does not include your content.
+            information about the app and device to Google; it does not include your content.
           </p>
 
           <h3>Device permissions</h3>
@@ -140,7 +142,7 @@
 
           <h3>Purchases</h3>
           <p>
-            If an app offers in-app purchases or subscriptions (for example Study Desk AI Premium), payment is handled
+            If an app offers in-app purchases or subscriptions (for example Study Desk Premium), payment is handled
             entirely by Google Play. We never see or store your card or bank details. To unlock your purchase and check
             that a subscription is still active, the app sends a random, anonymous app user ID and your Google Play
             purchase information (product, purchase token, dates and status) to RevenueCat, the service we use to
